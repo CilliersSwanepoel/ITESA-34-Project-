@@ -1,0 +1,61 @@
+[2024-10-18 14:13:32] North-South Light: Green, East-West Light: Red
+[2024-10-18 14:13:32] North-South Pedestrian Signal: Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:32] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Walk
+[2024-10-18 14:13:32] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:32] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:33] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:33] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:34] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:34] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:35] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:35] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:36] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:36] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:37] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:37] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:39] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:39] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Walk
+[2024-10-18 14:13:39] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:39] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:40] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:40] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:41] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:41] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:42] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:42] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:43] North-South Light: Yellow, East-West Light: Red
+[2024-10-18 14:13:43] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:43] North-South Light: Yellow, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:43] East-West Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:44] North-South Light: Yellow, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:44] East-West Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:45] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:45] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Walk
+[2024-10-18 14:13:45] North-South Light: Yellow, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:45] East-West Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:46] North-South Light: Red, East-West Light: Green
+[2024-10-18 14:13:46] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Walk
+[2024-10-18 14:13:46] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:46] East-West Light: Green, Pedestrian Signal: Walk
+[2024-10-18 14:13:47] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:47] East-West Light: Green, Pedestrian Signal: Walk
+[2024-10-18 14:13:48] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:48] East-West Light: Green, Pedestrian Signal: Walk
+[2024-10-18 14:13:49] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:49] East-West Light: Green, Pedestrian Signal: Walk
+[2024-10-18 14:13:50] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:50] East-West Light: Green, Pedestrian Signal: Walk
+[2024-10-18 14:13:52] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:52] North-South Pedestrian Signal: Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:52] North-South Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:52] East-West Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:53] North-South Light: Red, Pedestrian Signal: Walk
+[2024-10-18 14:13:53] East-West Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:54] North-South Light: Green, East-West Light: Red
+[2024-10-18 14:13:54] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:54] North-South Light: Green, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:54] East-West Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:55] North-South Light: Red, East-West Light: Yellow
+[2024-10-18 14:13:55] North-South Pedestrian Signal: Don't Walk, East-West Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:55] North-South Light: Red, Pedestrian Signal: Don't Walk
+[2024-10-18 14:13:55] East-West Light: Yellow, Pedestrian Signal: Don't Walk
