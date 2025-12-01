@@ -1,0 +1,14 @@
+﻿  event_groups.c
+  heap_4.c
+  list.c
+  main.c
+  port.c
+C:\Users\Cilliers Swanepoel\Documents\UniversityProjects\ITESAProject\weather_station_soft\main.c(12,28): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+C:\Users\Cilliers Swanepoel\Documents\UniversityProjects\ITESAProject\weather_station_soft\main.c(16,20): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+C:\Users\Cilliers Swanepoel\Documents\UniversityProjects\ITESAProject\weather_station_soft\main.c(70,30): warning C4566: character represented by universal-character-name '\uFFFD' cannot be represented in the current code page (1252)
+C:\Users\Cilliers Swanepoel\Documents\UniversityProjects\ITESAProject\weather_station_soft\main.c(81,16): warning C4566: character represented by universal-character-name '\uFFFD' cannot be represented in the current code page (1252)
+  queue.c
+  supporting_functions.c
+  tasks.c
+  Generating Code...
+  weather_station_soft.vcxproj -> C:\Users\Cilliers Swanepoel\Documents\UniversityProjects\ITESAProject\weather_station_soft\x64\Debug\weather_station_soft.exe

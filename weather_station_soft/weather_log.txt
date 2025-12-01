@@ -1,0 +1,2 @@
+[2024-10-13 21:48:11] Temperature: 4.10?C, Humidity: 41.00%
+[2024-10-13 21:48:22] Temperature: 46.70?C, Humidity: 85.00%
